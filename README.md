@@ -1,3 +1,5 @@
+
+
 #Genetic Programming
 
 ##Definition
@@ -96,6 +98,13 @@ For this reason, the Population->evolve function has a couple of extra parameter
 ##Conclusion
 This tutorial has given you some ideas about how genetic programming can be used and has inspired you to improve it and to try automatically generating programs for more complex problems.
 Although they may take a very long time to generate, once you find a good program, you can use it again and again.
+
+## How to Run
+
+To execute the example provided in this repository, ensure you have Node.js installed, then run the following command from the project root:
+```bash
+node Examples/FindTheEquation/run.js
+```
 
 ##Example: A Simple Mathematical Test
 
